@@ -1,0 +1,28 @@
+title: Xi (Irene) Yang
+description: Applied AI and machine learning, selected work, writing, and learning notes.
+url: https://ireneyang218.github.io
+baseurl: ""
+timezone: America/Los_Angeles
+permalink: /writing/:title/
+markdown: kramdown
+kramdown:
+  input: GFM
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - README.txt
+  - scripts
+  - vendor
+  - pdf
+  - read-only.zip
+  - assets/css
+  - assets/fonts
+  - assets/js
+  - assets/sass

@@ -1,0 +1,13 @@
+name: Xi (Irene) Yang
+subtitle: Applied AI and machine learning
+intro:
+  - Since 2019, I’ve worked across the full ML lifecycle, from developing predictive models and AI agents to deploying, evaluating, and improving them in production. Much of that work has been in enterprise SaaS, including revenue intelligence at Clari and agentic commerce at Salesforce.
+  - I’m interested in how agents are designed, what context they need, and how we can tell whether they’re getting better. That includes testing realistic scenarios in simulation, checking that evaluations are reliable, and learning from what happens after launch. I also care about what makes AI features and models useful enough for customers to adopt and reliable enough to keep using, especially when a shared platform has to support different data and workflows at scale.
+  - This is where I share projects I’ve worked on, ideas I’m thinking through, and notes on what I’m learning.
+profiles:
+  - label: LinkedIn
+    icon: linkedin
+    url: https://www.linkedin.com/in/xi-irene-yang/
+  - label: GitHub
+    icon: github
+    url: https://github.com/IreneYang218

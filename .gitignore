@@ -1,0 +1,6 @@
+.bundle/
+.DS_Store
+.jekyll-cache/
+.jekyll-metadata
+_site/
+vendor/

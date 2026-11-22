@@ -1,0 +1,15 @@
+---
+layout: base
+---
+<article class="post">
+  <header class="post-header">
+    <h1>{{ page.title | escape }}</h1>
+    <p class="metadata">{{ page.author | default: site.data.profile.name | escape }} · <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%B %-d, %Y' }}</time></p>
+    {% if page.description %}<p class="page-summary">{{ page.description | escape }}</p>{% endif %}
+  </header>
+  <div class="prose">{{ content }}</div>
+  <footer class="post-citation">
+    <h2>Cite this article</h2>
+    <p>{{ page.author | default: site.data.profile.name | escape }}. ({{ page.date | date: '%Y, %B %-d' }}). <a href="{{ page.url | absolute_url }}">{{ page.title | escape }}</a>.</p>
+  </footer>
+</article>

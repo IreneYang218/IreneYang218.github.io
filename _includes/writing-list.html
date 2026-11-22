@@ -1,0 +1,20 @@
+<ul class="writing-list">
+  {% for post in site.posts limit: include.post_limit %}
+    <li>
+      <time class="metadata" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%b %-d, %Y' }}</time>
+      <div>
+        <h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
+        {% if post.description %}<p>{{ post.description | escape }}</p>{% endif %}
+      </div>
+    </li>
+  {% endfor %}
+  {% for item in include.external %}
+    <li>
+      <span class="metadata">{{ item.publication | escape }} · {{ item.year }}</span>
+      <div>
+        <h3><a href="{{ item.url | escape }}">{{ item.title | escape }}</a></h3>
+        <p>{{ item.summary | escape }}</p>
+      </div>
+    </li>
+  {% endfor %}
+</ul>

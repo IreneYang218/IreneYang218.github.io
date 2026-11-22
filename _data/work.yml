@@ -1,0 +1,25 @@
+- id: shopper-agent-evaluation
+  title: Shopper Agent Evaluation
+  organization: Salesforce
+  summary: I designed and led the evaluation framework for Shopper Agent. Simulated conversations and automated checks help the team test changes across storefronts and ship with more confidence.
+  link:
+    label: MLcon article
+    url: https://entwickler.de/machine-learning/evaluating-ai-agents-for-the-enterprise
+- id: multi-signal-opportunity-score
+  title: Multi-Signal Opportunity Score
+  organization: Clari
+  summary: I led the work to add conversation and meeting signals to Clari’s deal-scoring model. The enhanced score helped sales teams spot at-risk deals and decide which opportunities to prioritize in pipeline reviews.
+  link:
+    label: How Clari’s scoring model works
+    url: 'https://pages.clari.com/rs/866-BBG-005/images/CRM%20Scoring%20Whitepaper.pdf?version=0#page=4'
+- id: model-registry
+  title: Model Registry
+  organization: Clari
+  summary: I built a model registry that supported the lifecycle of production AI and ML features for more than 1,000 customers.
+  link:
+    label: Related published patent application
+    url: https://patents.google.com/patent/US20240354600A1/en
+- id: authoring-agent
+  title: Authoring Agent
+  organization: Salesforce
+  summary: Helps teams customize agents through prompts or configuration and validate how those changes affect agent behavior before rollout.

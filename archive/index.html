@@ -1,0 +1,41 @@
+---
+layout: base
+title: Archive
+description: Earlier machine learning and data science projects and research by Xi (Irene) Yang.
+---
+<header class="page-intro" id="skills">
+  <h1>Archive</h1>
+  <p class="page-summary">Earlier projects and research.</p>
+</header>
+
+{% for group in site.data.archive.projects %}
+  <section class="section" id="{{ group.id | escape }}" aria-labelledby="{{ group.id | escape }}-title">
+    <h2 id="{{ group.id | escape }}-title">{{ group.title | escape }}</h2>
+    <div class="archive-list">
+      {% for item in group.items %}
+        <article class="archive-item">
+          <img src="{{ item.image | relative_url }}" alt="" loading="lazy" width="160" height="100">
+          <div>
+            <h3><a href="{{ item.url | escape }}">{{ item.title | escape }}</a></h3>
+            <p>{{ item.summary | escape }}</p>
+          </div>
+        </article>
+      {% endfor %}
+    </div>
+  </section>
+{% endfor %}
+
+<section class="section" id="earlier-research" aria-labelledby="earlier-research-title">
+  <h2 id="earlier-research-title">Earlier Research</h2>
+  <ul class="writing-list">
+    {% for paper in site.data.archive.publications %}
+      <li>
+        <span class="metadata">{{ paper.year }}</span>
+        <div>
+          <h3><a href="{{ paper.url | escape }}">{{ paper.title | escape }}</a></h3>
+          <p>{{ paper.venue | escape }}</p>
+        </div>
+      </li>
+    {% endfor %}
+  </ul>
+</section>

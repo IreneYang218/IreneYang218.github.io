@@ -1,0 +1,19 @@
+{% assign project_limit = include.limit | default: site.data.work.size %}
+<div class="project-list">
+  {% for project in site.data.work limit:project_limit %}
+    <article class="project" id="{{ project.id | escape }}">
+      <header>
+        <{{ include.heading }} class="project-title">{{ project.title | escape }}</{{ include.heading }}>
+        <p class="metadata">{{ project.organization | escape }}</p>
+      </header>
+      <div>
+        <p>{{ project.summary | escape }}</p>
+        {% if project.link %}
+          <div class="project-links">
+            {% if project.link %}<a class="project-link" href="{{ project.link.url | escape }}">{{ project.link.label | escape }}</a>{% endif %}
+          </div>
+        {% endif %}
+      </div>
+    </article>
+  {% endfor %}
+</div>

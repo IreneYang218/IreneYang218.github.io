@@ -1,0 +1,15 @@
+- title: Evaluating AI Agents for the Enterprise
+  publication: MLcon
+  year: 2026
+  url: https://entwickler.de/machine-learning/evaluating-ai-agents-for-the-enterprise
+  summary: How we evaluate a shopping agent across storefronts and test the evaluators themselves. With Pushkar Garg.
+- title: "Ray Summit 2025: AI Infrastructure Trends and Insights"
+  publication: LinkedIn
+  year: 2025
+  url: https://www.linkedin.com/posts/xi-irene-yang_ray-summit-2025-notion-activity-7407312686511775744-oN9j
+  summary: Notes on model serving, multimodal data processing, and what I wanted to hear about agent evaluation.
+- title: Keywords Extraction with Ngram and Modified Skip-gram based on spaCy
+  publication: Medium
+  year: 2019
+  url: https://medium.com/reputation-com-datascience-blog/keywords-extraction-with-ngram-and-modified-skip-gram-based-on-spacy-14e5625fce23
+  summary: Using dependency parsing to extract phrases from customer reviews, even when the words are apart.

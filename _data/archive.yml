@@ -1,0 +1,51 @@
+projects:
+  - id: ml
+    title: Applied Machine Learning
+    items:
+      - title: Mobile In-App Purchase Prediction
+        summary: Predicted purchases within 7 and 14 days using time-series features and stacked classifiers.
+        image: /images/purchase.png
+        url: https://docs.google.com/presentation/d/1iplzIa1wCSp3Rqu_qZS3FaVHslR9NRI9p60RaM6O3qY/edit?usp=sharing
+      - title: Google Analytics Customer Revenue Prediction
+        summary: Used session-level data to predict customer-level e-commerce revenue for the Google Merchandise Store.
+        image: /images/google_shopping.jpg
+        url: https://github.com/ml-bestgroup/Google_Analytics_Customer_Revenue_Prediction
+  - id: nlp
+    title: Natural Language Processing
+    items:
+      - title: Newsfeed Product Development
+        summary: Built an analytical newsfeed to explore topic controversy and the influence of news authors.
+        image: /images/news.jpg
+        url: https://github.com/IreneYang218/Newsfeed_Product
+  - id: ds
+    title: Data Science and Systems
+    items:
+      - title: Distributed NYC Parking Tickets Clustering Analysis
+        summary: Clustered parking violations and compared time and cost efficiency across AWS EMR configurations.
+        image: /images/parkingtickets.jpg
+        url: https://github.com/IreneYang218/Distributed_Clustering_Analysis_for_NYC_Parking_Tickets
+      - title: Canada Bankruptcy Rate Prediction
+        summary: Compared time-series models for forecasting three years of Canadian bankruptcy rates.
+        image: /images/bankruptcy.png
+        url: https://github.com/IreneYang218/Bankruptcy_Rate_Prediction
+      - title: "Data Visualization: Airbnb in San Francisco"
+        summary: Mapped the geography and host characteristics of San Francisco Airbnb listings in Tableau.
+        image: /images/airbnb.jpg
+        url: https://github.com/IreneYang218/DataViz_Airbnb
+      - title: Machine Learning Algorithm Implementation
+        summary: Implemented algorithms such as isolation forest and gradient boosting from scratch.
+        image: /images/ml_algorithm.png
+        url: https://github.com/IreneYang218/ML-Algorithm-Implementation
+      - title: Qichacha Web Scraping
+        summary: Collected public company information using Scrapy.
+        image: /images/scrapping.jpg
+        url: https://github.com/IreneYang218/Qichachascrapy
+publications:
+  - title: Controversy Score Calculation for News Articles
+    venue: IEEE TransAI
+    year: 2019
+    url: https://doi.org/10.1109/TransAI46475.2019.00018
+  - title: Distributed Data Analytics Framework for Cluster Analysis of Parking Violation
+    venue: IEEE SmartWorld/SCALCOM/UIC/ATC/CBDCom/IOP/SCI
+    year: 2019
+    url: https://doi.org/10.1109/SmartWorld-UIC-ATC-SCALCOM-IOP-SCI.2019.00342

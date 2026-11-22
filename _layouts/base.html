@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    {% assign site_name = site.data.profile.name %}
+    {% capture document_title %}{% if page.title %}{{ page.title }} | {% endif %}{{ site_name }}{% endcapture %}
+    {% assign description = page.description | default: site.description %}
+    <title>{{ document_title | escape }}</title>
+    <meta name="description" content="{{ description | escape }}">
+    <link rel="canonical" href="{{ page.url | absolute_url }}">
+    <meta property="og:title" content="{{ document_title | escape }}">
+    <meta property="og:description" content="{{ description | escape }}">
+    <meta property="og:url" content="{{ page.url | absolute_url }}">
+    <meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
+    {% if page.layout == 'post' %}
+      <meta name="author" content="{{ page.author | default: site_name | escape }}">
+      <meta name="citation_title" content="{{ page.title | escape }}">
+      <meta name="citation_author" content="{{ page.author | default: site_name | escape }}">
+      <meta name="citation_publication_date" content="{{ page.date | date: '%Y/%m/%d' }}">
+    {% endif %}
+    <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+    {% if page.url == '/' %}
+      <script defer src="{{ '/assets/archive-links.js' | relative_url }}" data-archive="{{ '/archive/' | relative_url }}"></script>
+    {% endif %}
+  </head>
+  <body id="top"{% if page.url == '/' %} class="home"{% endif %}>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="page">
+      {% unless page.url == '/' %}
+        <header class="site-header">
+          <a class="site-name" href="{{ '/' | relative_url }}">{{ site_name | escape }}</a>
+          <nav class="site-nav" aria-label="Site navigation">
+            <a href="{{ '/' | relative_url }}#selected-work">Selected Work</a>
+            <a href="{{ '/writing/' | relative_url }}"{% if page.url == '/writing/' %} aria-current="page"{% endif %}>Writing</a>
+            <a href="{{ '/archive/' | relative_url }}"{% if page.url == '/archive/' %} aria-current="page"{% endif %}>Archive</a>
+          </nav>
+        </header>
+      {% endunless %}
+      <main id="main">{{ content }}</main>
+      <footer class="site-footer">
+        {% if page.url == '/' %}<a href="{{ '/archive/' | relative_url }}">Archive</a>{% endif %}
+        <a href="#top">Back to top</a>
+      </footer>
+    </div>
+  </body>
+</html>
