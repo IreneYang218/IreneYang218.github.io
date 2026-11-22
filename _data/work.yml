@@ -12,6 +12,9 @@
   link:
     label: How Clari’s scoring model works
     url: 'https://pages.clari.com/rs/866-BBG-005/images/CRM%20Scoring%20Whitepaper.pdf?version=0#page=4'
+  impact_link:
+    label: How customers used opportunity scoring
+    url: https://tei.forrester.com/go/Clari/RevenueOrchestrationPlatform/
 - id: model-registry
   title: Model Registry
   organization: Clari

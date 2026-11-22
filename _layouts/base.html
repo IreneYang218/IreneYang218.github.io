@@ -31,7 +31,7 @@
         <header class="site-header">
           <a class="site-name" href="{{ '/' | relative_url }}">{{ site_name | escape }}</a>
           <nav class="site-nav" aria-label="Site navigation">
-            <a href="{{ '/' | relative_url }}#selected-work">Selected Work</a>
+            <a href="{{ '/work/' | relative_url }}"{% if page.url == '/work/' %} aria-current="page"{% endif %}>Selected Work</a>
             <a href="{{ '/writing/' | relative_url }}"{% if page.url == '/writing/' %} aria-current="page"{% endif %}>Writing</a>
             <a href="{{ '/archive/' | relative_url }}"{% if page.url == '/archive/' %} aria-current="page"{% endif %}>Archive</a>
           </nav>

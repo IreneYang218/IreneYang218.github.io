@@ -1,6 +1,10 @@
 {% assign project_limit = include.limit | default: site.data.work.size %}
 <div class="project-list">
   {% for project in site.data.work limit:project_limit %}
+    {% assign impact_link = nil %}
+    {% if include.show_impact_links %}
+      {% assign impact_link = project.impact_link %}
+    {% endif %}
     <article class="project" id="{{ project.id | escape }}">
       <header>
         <{{ include.heading }} class="project-title">{{ project.title | escape }}</{{ include.heading }}>
@@ -8,9 +12,10 @@
       </header>
       <div>
         <p>{{ project.summary | escape }}</p>
-        {% if project.link %}
+        {% if project.link or impact_link %}
           <div class="project-links">
             {% if project.link %}<a class="project-link" href="{{ project.link.url | escape }}">{{ project.link.label | escape }}</a>{% endif %}
+            {% if impact_link %}<a class="project-link" href="{{ impact_link.url | escape }}">{{ impact_link.label | escape }}</a>{% endif %}
           </div>
         {% endif %}
       </div>

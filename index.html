@@ -32,8 +32,8 @@ layout: base
 
 <section class="section" id="selected-work" aria-labelledby="selected-work-title">
   <h2 id="selected-work-title">Selected Work</h2>
-  {% include project-list.html heading='h3' %}
-  <p class="section-link"><a href="{{ '/archive/' | relative_url }}">Browse earlier work</a></p>
+  {% include project-list.html limit=3 heading='h3' %}
+  <p class="section-link"><a href="{{ '/work/' | relative_url }}">View all work</a></p>
 </section>
 
 <section class="section" id="writing" aria-labelledby="writing-title">
