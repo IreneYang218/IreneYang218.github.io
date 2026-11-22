@@ -5,3 +5,14 @@
 _site/
 /pdf/
 vendor/
+
+# Retired portfolio files may still be present in older local clones.
+/README.txt
+/read-only.zip
+/assets/css/
+/assets/fonts/
+/assets/js/
+/assets/sass/
+/images/avatar.jpeg
+/images/header_tmp.png
+/images/keywords.png

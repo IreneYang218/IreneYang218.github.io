@@ -26,3 +26,6 @@ exclude:
   - assets/fonts
   - assets/js
   - assets/sass
+  - images/avatar.jpeg
+  - images/header_tmp.png
+  - images/keywords.png
