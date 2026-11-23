@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1180" viewBox="0 0 720 1180">
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0v6l9-3z" fill="#64748B"/></marker><marker id="r" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0v6l9-3z" fill="#E11D48"/></marker><filter id="s"><feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#0F172A" flood-opacity=".10"/></filter></defs>
+  <rect width="720" height="1180" rx="28" fill="#F8FAFC"/>
+  <text x="48" y="64" font-family="Inter,Arial,sans-serif" font-size="30" font-weight="700" fill="#0F172A">The token-maximization phase</text>
+  <text x="48" y="102" font-family="Inter,Arial,sans-serif" font-size="18" fill="#64748B">Ship fast, patch repeatedly.</text>
+  <g font-family="Inter,Arial,sans-serif" text-anchor="middle" filter="url(#s)">
+    <g><rect x="105" y="155" width="510" height="115" rx="18" fill="#FFF1F2" stroke="#FB7185" stroke-width="2"/><text x="360" y="198" font-size="22" font-weight="700" fill="#0F172A">Rough requirements</text><text x="360" y="232" font-size="16" fill="#BE123C">limited alignment · missing tradeoffs</text></g>
+    <g><rect x="85" y="320" width="550" height="145" rx="20" fill="#CCFBF1" stroke="#0D9488" stroke-width="3"/><text x="360" y="365" font-size="23" font-weight="700" fill="#0F172A">AI plans + implements</text><text x="360" y="402" font-size="17" fill="#0F766E">parallel agents · large changes · long sessions</text><text x="360" y="433" font-size="16" fill="#0F766E">less visible human alignment</text></g>
+    <g><rect x="105" y="515" width="510" height="115" rx="18" fill="#E0F2FE" stroke="#38BDF8" stroke-width="2"/><text x="360" y="558" font-size="22" font-weight="700" fill="#0F172A">AI review</text><text x="360" y="592" font-size="16" fill="#0369A1">bugs · style · local reasoning</text></g>
+    <g><rect x="105" y="680" width="510" height="115" rx="18" fill="#FFF" stroke="#CBD5E1" stroke-width="2"/><text x="360" y="723" font-size="22" font-weight="700" fill="#0F172A">Ship</text><text x="360" y="757" font-size="16" fill="#64748B">fast merge · thin verification</text></g>
+    <g><rect x="105" y="845" width="510" height="115" rx="18" fill="#FFF1F2" stroke="#E11D48" stroke-width="3"/><text x="360" y="888" font-size="22" font-weight="700" fill="#0F172A">AI patches</text><text x="360" y="922" font-size="16" fill="#BE123C">fix symptoms · retry quickly</text></g>
+  </g>
+  <g stroke="#64748B" stroke-width="3" marker-end="url(#a)"><path d="M360 270v45"/><path d="M360 465v45"/><path d="M360 630v45"/><path d="M360 795v45"/></g>
+  <path d="M620 905h50V390h-30" fill="none" stroke="#E11D48" stroke-width="4" marker-end="url(#r)"/>
+  <rect x="55" y="1020" width="610" height="82" rx="24" fill="#FFE4E6" stroke="#FDA4AF"/><text x="360" y="1054" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="700" fill="#9F1239">More output → more verification → more patches</text><text x="360" y="1082" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="700" fill="#9F1239">→ less trust</text>
+  <text x="360" y="1140" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="16" fill="#64748B">The bottleneck moves to understanding and validation.</text>
+</svg>

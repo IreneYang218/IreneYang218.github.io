@@ -22,7 +22,7 @@ body {
   overflow-wrap: anywhere;
 }
 
-h1, h2, h3, p, ul { margin: 0; }
+h1, h2, h3, p, ul, figure { margin: 0; }
 a { color: var(--accent); text-underline-offset: .19em; }
 a:hover { text-decoration-thickness: .12em; }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
@@ -143,13 +143,33 @@ h3, .project-title { font-size: 1.125rem; font-weight: 600; line-height: 1.35; l
 .prose > * + * { margin-top: 1em; }
 .prose :is(h2, h3) { margin-top: 1.55em; }
 .prose img { max-width: 100%; height: auto; }
+.prose ul { padding-left: 1.35rem; }
+.prose li + li { margin-top: .5em; }
 .prose code { font-family: var(--mono); font-size: .92em; }
 .prose pre { overflow: auto; padding: 1em; background: var(--hover); }
 .prose table { display: block; overflow-x: auto; border-collapse: collapse; }
 .prose :is(th, td) { padding: .45rem .65rem; border: 1px solid var(--rule); text-align: left; }
 .prose blockquote { margin-inline: 0; padding-left: 1rem; border-left: 2px solid var(--accent); }
-.post-citation { margin: 2rem 0; padding-top: 1.25rem; border-top: 1px solid var(--rule); }
-.post-citation p { margin-top: .5rem; }
+.article-figure {
+  margin-block: 1.75rem;
+  padding: .75rem;
+  border: 1px solid var(--rule);
+  border-radius: .75rem;
+  background: #fff;
+}
+.article-figure picture, .article-figure img { display: block; width: 100%; }
+.article-figure figcaption { margin-top: .7rem; color: var(--quiet); font-size: .875rem; line-height: 1.55; }
+.post-citation { margin: 2.75rem 0 2rem; padding-top: 1.25rem; border-top: 1px solid var(--rule); }
+.post-citation summary { cursor: pointer; color: var(--accent); font-weight: 600; }
+.citation-content { margin-top: 1rem; padding: 1rem; border: 1px solid var(--rule); border-radius: .5rem; background: #fff; }
+.citation-heading { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-top: 1rem; }
+.citation-heading:first-child { margin-top: 0; }
+.citation-heading h2 { font-size: 1rem; letter-spacing: -.02em; }
+.citation-content p { margin-top: .5rem; }
+.citation-content pre { margin: .5rem 0 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+.copy-button { padding: .4rem .65rem; border: 1px solid var(--rule); border-radius: .35rem; background: var(--paper); color: var(--ink); font: 600 .75rem/1 var(--sans); cursor: pointer; }
+.copy-button:hover { background: var(--hover); }
+.copy-status { min-height: 1.25rem; color: var(--quiet); font-size: .8125rem; }
 
 @media (max-width: 43rem) {
   .hero { grid-template-columns: minmax(0, 1fr); row-gap: 1.5rem; }

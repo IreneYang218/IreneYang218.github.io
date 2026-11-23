@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1320" viewBox="0 0 720 1320">
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0v6l9-3z" fill="#64748B"/></marker><filter id="s"><feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#0F172A" flood-opacity=".10"/></filter></defs>
+  <rect width="720" height="1320" rx="28" fill="#F8FAFC"/>
+  <text x="48" y="68" font-family="Inter,Arial,sans-serif" font-size="32" font-weight="700" fill="#0F172A">AI-assisted coding</text>
+  <text x="48" y="108" font-family="Inter,Arial,sans-serif" font-size="19" fill="#64748B">The pipeline stays; implementation accelerates.</text>
+  <g font-family="Inter,Arial,sans-serif" text-anchor="middle" filter="url(#s)">
+    <g><rect x="100" y="170" width="520" height="105" rx="18" fill="#FFF" stroke="#CBD5E1" stroke-width="2"/><text x="360" y="212" font-size="22" font-weight="700" fill="#0F172A">Requirements</text><text x="360" y="245" font-size="17" fill="#64748B">human-led</text></g>
+    <g><rect x="100" y="310" width="520" height="105" rx="18" fill="#FFF" stroke="#CBD5E1" stroke-width="2"/><text x="360" y="352" font-size="22" font-weight="700" fill="#0F172A">Explore</text><text x="360" y="385" font-size="17" fill="#64748B">human-led</text></g>
+    <g><rect x="100" y="450" width="520" height="105" rx="18" fill="#F0FDFA" stroke="#5EEAD4" stroke-width="2"/><text x="360" y="492" font-size="22" font-weight="700" fill="#0F172A">Design</text><text x="360" y="525" font-size="17" fill="#0F766E">human-led · AI-supported</text></g>
+    <g><rect x="100" y="590" width="520" height="105" rx="18" fill="#FFF" stroke="#CBD5E1" stroke-width="2"/><text x="360" y="632" font-size="22" font-weight="700" fill="#0F172A">Plan</text><text x="360" y="665" font-size="17" fill="#64748B">human-led</text></g>
+    <g><rect x="80" y="725" width="560" height="135" rx="20" fill="#CCFBF1" stroke="#0D9488" stroke-width="3"/><text x="360" y="770" font-size="23" font-weight="700" fill="#0F172A">Implementation</text><text x="360" y="804" font-size="18" font-weight="700" fill="#0F766E">AI-accelerated</text><text x="360" y="836" font-size="16" fill="#0F766E">generate · explain · test · review</text></g>
+    <g><rect x="100" y="895" width="520" height="105" rx="18" fill="#FFF" stroke="#CBD5E1" stroke-width="2"/><text x="360" y="937" font-size="22" font-weight="700" fill="#0F172A">QA</text><text x="360" y="970" font-size="17" fill="#64748B">human-owned</text></g>
+    <g><rect x="100" y="1035" width="520" height="105" rx="18" fill="#FFF" stroke="#CBD5E1" stroke-width="2"/><text x="360" y="1077" font-size="22" font-weight="700" fill="#0F172A">Release</text><text x="360" y="1110" font-size="17" fill="#64748B">human-owned</text></g>
+  </g>
+  <g stroke="#64748B" stroke-width="3" marker-end="url(#a)"><path d="M360 275v30"/><path d="M360 415v30"/><path d="M360 555v30"/><path d="M360 695v25"/><path d="M360 860v30"/><path d="M360 1000v30"/></g>
+  <rect x="145" y="1195" width="430" height="65" rx="32" fill="#0F766E"/><text x="360" y="1235" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="700" fill="#FFF">Higher speed, familiar control</text>
+</svg>

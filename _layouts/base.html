@@ -18,11 +18,25 @@
       <meta name="citation_title" content="{{ page.title | escape }}">
       <meta name="citation_author" content="{{ page.author | default: site_name | escape }}">
       <meta name="citation_publication_date" content="{{ page.date | date: '%Y/%m/%d' }}">
+      <meta name="citation_public_url" content="{{ page.url | absolute_url }}">
+      <meta property="article:published_time" content="{{ page.date | date_to_xmlschema }}">
+      <script type="application/ld+json">
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": {{ page.title | jsonify }},
+          "description": {{ description | jsonify }},
+          "author": {"@type": "Person", "name": {{ page.author | default: site_name | jsonify }}},
+          "datePublished": "{{ page.date | date_to_xmlschema }}",
+          "mainEntityOfPage": {{ page.url | absolute_url | jsonify }}
+        }
+      </script>
     {% endif %}
     <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
     {% if page.url == '/' %}
       <script defer src="{{ '/assets/archive-links.js' | relative_url }}" data-archive="{{ '/archive/' | relative_url }}"></script>
     {% endif %}
+    {% if page.layout == 'post' %}<script defer src="{{ '/assets/citation.js' | relative_url }}"></script>{% endif %}
   </head>
   <body id="top"{% if page.url == '/' %} class="home"{% endif %}>
     <a class="skip-link" href="#main">Skip to content</a>

@@ -1,15 +1,37 @@
 ---
 layout: base
 ---
+{% assign reading_minutes = content | strip_html | number_of_words | plus: 219 | divided_by: 220 %}
 <article class="post">
   <header class="post-header">
     <h1>{{ page.title | escape }}</h1>
-    <p class="metadata">{{ page.author | default: site.data.profile.name | escape }} · <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%B %-d, %Y' }}</time></p>
+    <p class="metadata">{{ page.author | default: site.data.profile.name | escape }} · <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%B %-d, %Y' }}</time> · {{ reading_minutes }} min read</p>
     {% if page.description %}<p class="page-summary">{{ page.description | escape }}</p>{% endif %}
   </header>
   <div class="prose">{{ content }}</div>
-  <footer class="post-citation">
-    <h2>Cite this article</h2>
-    <p>{{ page.author | default: site.data.profile.name | escape }}. ({{ page.date | date: '%Y, %B %-d' }}). <a href="{{ page.url | absolute_url }}">{{ page.title | escape }}</a>.</p>
+  <footer>
+    <details class="post-citation">
+      <summary>Cite this essay</summary>
+      <div class="citation-content">
+        <div class="citation-heading">
+          <h2>Plain-text citation</h2>
+          <button type="button" class="copy-button" data-copy-target="plain-citation">Copy</button>
+        </div>
+        <p id="plain-citation">{{ page.author | default: site.data.profile.name | escape }}. ({{ page.date | date: '%Y, %B %-d' }}). <em>{{ page.title | escape }}</em>. {{ page.url | absolute_url }}</p>
+        <div class="citation-heading">
+          <h2>BibTeX</h2>
+          <button type="button" class="copy-button" data-copy-target="bibtex-citation">Copy</button>
+        </div>
+        <pre id="bibtex-citation"><code>@misc{ {{- page.citation_key | default: 'personal-essay' -}},
+  author = { {{- page.author | default: site.data.profile.name | escape -}} },
+  title = { {{- page.title | escape -}} },
+  year = { {{- page.date | date: '%Y' -}} },
+  month = { {{- page.date | date: '%B' -}} },
+  howpublished = {Personal website},
+  url = { {{- page.url | absolute_url -}} }
+}</code></pre>
+        <p class="copy-status" aria-live="polite"></p>
+      </div>
+    </details>
   </footer>
 </article>

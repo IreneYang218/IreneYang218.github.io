@@ -1,7 +1,8 @@
 <ul class="writing-list">
   {% for post in site.posts limit: include.post_limit %}
+    {% assign reading_minutes = post.content | strip_html | number_of_words | plus: 219 | divided_by: 220 %}
     <li>
-      <time class="metadata" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%b %-d, %Y' }}</time>
+      <p class="metadata"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%b %-d, %Y' }}</time><br>{{ reading_minutes }} min read</p>
       <div>
         <h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
         {% if post.description %}<p>{{ post.description | escape }}</p>{% endif %}

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="650" viewBox="0 0 1600 650">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#475569"/></marker>
+    <marker id="purpleArrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#7C3AED"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#0F172A" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect width="1600" height="650" rx="28" fill="#F8FAFC"/>
+  <text x="70" y="70" font-family="Inter,Arial,sans-serif" font-size="30" font-weight="700" fill="#0F172A">A more sustainable loop: stronger steering, reliable execution</text>
+  <text x="70" y="108" font-family="Inter,Arial,sans-serif" font-size="18" fill="#64748B">The pipeline stays familiar. What changes is where humans steer and where agents can run.</text>
+
+  <g font-family="Inter,Arial,sans-serif" font-size="15">
+    <rect x="420" y="130" width="20" height="20" rx="5" fill="#F3E8FF" stroke="#7C3AED" stroke-width="2"/>
+    <text x="451" y="146" fill="#6D28D9">heavier human steering</text>
+    <rect x="700" y="130" width="20" height="20" rx="5" fill="#CCFBF1" stroke="#0D9488" stroke-width="2"/>
+    <text x="731" y="146" fill="#0F766E">agent-led work</text>
+    <rect x="900" y="130" width="20" height="20" rx="5" fill="#E0F2FE" stroke="#0284C7" stroke-width="2"/>
+    <text x="931" y="146" fill="#0369A1">automated validation</text>
+  </g>
+
+  <g font-family="Inter,Arial,sans-serif" text-anchor="middle" filter="url(#shadow)">
+    <g><rect x="45" y="195" width="215" height="145" rx="20" fill="#F3E8FF" stroke="#7C3AED" stroke-width="3"/><text x="152" y="236" font-size="19" font-weight="700" fill="#0F172A">1. Clean context</text><text x="152" y="262" font-size="19" font-weight="700" fill="#0F172A">&amp; requirements</text><text x="152" y="296" font-size="15" fill="#6D28D9">code · architecture</text><text x="152" y="320" font-size="15" fill="#6D28D9">goals · constraints</text></g>
+    <g><rect x="290" y="205" width="190" height="125" rx="20" fill="#CCFBF1" stroke="#0D9488" stroke-width="3"/><text x="385" y="249" font-size="20" font-weight="700" fill="#0F172A">2. Explore / PoC</text><text x="385" y="282" font-size="15" fill="#0F766E">human-directed goals</text><text x="385" y="306" font-size="15" fill="#0F766E">agent-led experiments</text></g>
+    <g><rect x="510" y="195" width="215" height="145" rx="20" fill="#F3E8FF" stroke="#7C3AED" stroke-width="3"/><text x="618" y="236" font-size="20" font-weight="700" fill="#0F172A">3. Align &amp; design</text><text x="618" y="270" font-size="15" fill="#6D28D9">interfaces · tradeoffs</text><text x="618" y="294" font-size="15" fill="#6D28D9">definition of done</text><text x="618" y="318" font-size="15" fill="#6D28D9">design review</text></g>
+    <g><rect x="755" y="185" width="230" height="165" rx="20" fill="#CCFBF1" stroke="#0D9488" stroke-width="3"/><text x="870" y="230" font-size="20" font-weight="700" fill="#0F172A">4. Implementation</text><text x="870" y="264" font-size="15" fill="#0F766E">implement · parallelize</text><text x="870" y="288" font-size="15" fill="#0F766E">self-review</text><text x="870" y="312" font-size="15" fill="#0F766E">bounded changes</text><text x="870" y="336" font-size="15" fill="#0F766E">record decisions</text></g>
+    <g><rect x="1015" y="185" width="230" height="165" rx="20" fill="#E0F2FE" stroke="#0284C7" stroke-width="3"/><text x="1130" y="230" font-size="20" font-weight="700" fill="#0F172A">5. Validate</text><text x="1130" y="264" font-size="15" fill="#0369A1">lint · compile · unit</text><text x="1130" y="288" font-size="15" fill="#0369A1">integration · evals</text><text x="1130" y="312" font-size="15" fill="#0369A1">end-to-end smoke</text><text x="1130" y="336" font-size="15" fill="#0369A1">regression checks</text></g>
+    <g><rect x="1275" y="195" width="260" height="145" rx="20" fill="#F3E8FF" stroke="#7C3AED" stroke-width="3"/><text x="1405" y="236" font-size="20" font-weight="700" fill="#0F172A">6. Release &amp; monitor</text><text x="1405" y="270" font-size="15" fill="#6D28D9">staged rollout</text><text x="1405" y="294" font-size="15" fill="#6D28D9">observe outcomes</text><text x="1405" y="318" font-size="15" fill="#6D28D9">capture learnings</text></g>
+  </g>
+
+  <g stroke="#475569" stroke-width="3" fill="none" marker-end="url(#arrow)"><path d="M260 268 H287"/><path d="M480 268 H507"/><path d="M725 268 H752"/><path d="M985 268 H1012"/><path d="M1245 268 H1272"/></g>
+  <path d="M1130 360 V430 H870 V360" stroke="#0284C7" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+  <text x="1000" y="420" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#0369A1">deterministic fix-and-verify loop</text>
+  <path d="M1405 350 V505 H152 V350" stroke="#7C3AED" stroke-width="4" fill="none" marker-end="url(#purpleArrow)"/>
+  <rect x="560" y="474" width="490" height="62" rx="31" fill="#FAF5FF" stroke="#C4B5FD"/>
+  <text x="805" y="502" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="700" fill="#6D28D9">Production feedback updates context</text>
+  <text x="805" y="524" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="14" fill="#6D28D9">The next engineer—and the next agent—starts from a better system.</text>
+  <text x="800" y="602" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="17" fill="#64748B">More AI can be embedded in implementation without removing human judgment from the system.</text>
+</svg>

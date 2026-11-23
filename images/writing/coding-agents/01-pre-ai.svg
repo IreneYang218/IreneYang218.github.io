@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="460" viewBox="0 0 1600 460">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#5B6472"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#0F172A" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect width="1600" height="460" rx="28" fill="#F8FAFC"/>
+  <text x="70" y="70" font-family="Inter,Arial,sans-serif" font-size="30" font-weight="700" fill="#0F172A">Before AI: a deliberate, human-steered pipeline</text>
+  <text x="70" y="108" font-family="Inter,Arial,sans-serif" font-size="18" fill="#64748B">Slow, sequential, and expensive to redo — but decisions stayed visible.</text>
+  <g font-family="Inter,Arial,sans-serif" text-anchor="middle" filter="url(#shadow)">
+    <g><rect x="55" y="175" width="190" height="110" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/><text x="150" y="222" font-size="20" font-weight="700" fill="#0F172A">Requirements</text><text x="150" y="252" font-size="16" fill="#64748B">use cases</text></g>
+    <g><rect x="275" y="175" width="190" height="110" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/><text x="370" y="222" font-size="20" font-weight="700" fill="#0F172A">Explore</text><text x="370" y="252" font-size="16" fill="#64748B">experiments · PoCs</text></g>
+    <g><rect x="495" y="175" width="190" height="110" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/><text x="590" y="213" font-size="20" font-weight="700" fill="#0F172A">Design</text><text x="590" y="243" font-size="16" fill="#64748B">architecture · schemas</text><text x="590" y="265" font-size="16" fill="#64748B">contracts</text></g>
+    <g><rect x="715" y="175" width="190" height="110" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/><text x="810" y="222" font-size="20" font-weight="700" fill="#0F172A">Plan</text><text x="810" y="252" font-size="16" fill="#64748B">phases · capacity</text></g>
+    <g><rect x="935" y="175" width="190" height="110" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/><text x="1030" y="213" font-size="20" font-weight="700" fill="#0F172A">Implementation</text><text x="1030" y="243" font-size="16" fill="#64748B">code · review</text><text x="1030" y="265" font-size="16" fill="#64748B">developer test</text></g>
+    <g><rect x="1155" y="175" width="170" height="110" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/><text x="1240" y="222" font-size="20" font-weight="700" fill="#0F172A">QA</text><text x="1240" y="252" font-size="16" fill="#64748B">stage environment</text></g>
+    <g><rect x="1355" y="175" width="190" height="110" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/><text x="1450" y="222" font-size="20" font-weight="700" fill="#0F172A">Release</text><text x="1450" y="252" font-size="16" fill="#64748B">rollout · monitor</text></g>
+  </g>
+  <g stroke="#5B6472" stroke-width="3" fill="none" marker-end="url(#arrow)"><path d="M245 230 H272"/><path d="M465 230 H492"/><path d="M685 230 H712"/><path d="M905 230 H932"/><path d="M1125 230 H1152"/><path d="M1325 230 H1352"/></g>
+  <g font-family="Inter,Arial,sans-serif" text-anchor="middle"><text x="800" y="365" font-size="17" font-weight="700" fill="#334155">Human alignment and decision-making at every stage</text><line x1="165" y1="330" x2="1435" y2="330" stroke="#94A3B8" stroke-width="2" stroke-dasharray="8 8"/></g>
+</svg>
