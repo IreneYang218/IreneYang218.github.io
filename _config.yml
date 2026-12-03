@@ -1,5 +1,9 @@
 title: Xi (Irene) Yang
 description: Applied AI and machine learning, selected work, writing, and learning notes.
+social_preview:
+  image: /images/social-preview.png
+  width: 1200
+  height: 630
 url: https://ireneyang218.github.io
 baseurl: ""
 timezone: America/Los_Angeles
